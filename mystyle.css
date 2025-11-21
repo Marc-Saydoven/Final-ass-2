@@ -1,0 +1,23 @@
+body {
+  font-family: Arial, sans-serif;
+  text-align: center;
+  background-color: brown;
+  
+}
+
+h1 {
+  font-size: 28px;
+}
+
+img {
+  max-width: 100%;
+}
+
+a {
+  color: blue;
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: underline;
+}   
